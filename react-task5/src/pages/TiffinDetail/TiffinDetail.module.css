@@ -1,0 +1,44 @@
+.container{
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #f0d3b6;
+  text-align: center;
+}
+.title{
+  margin-bottom: 10px;
+}
+.price{
+  color: #e67e22;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.subtitle{
+  margin-bottom: 10px;
+}
+.plans{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.btn{
+  padding: 8px 12px;
+  border: none;
+  background-color: #333;
+  color: white;
+  border-radius: 5px;
+  cursor:pointer;
+}
+.btn:hover{
+  background-color: #000;
+}
+.notfound{
+  text-align: center;
+  margin-top: 50px;
+  color: red;
+}
+
